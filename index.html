@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base target="_top">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venue Specialist Toolkit</title>
+<meta name="description" content="Quoting and tracking tools for the Chapel of the Flowers sales floor.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Venue Specialist Toolkit">
+<meta property="og:description" content="Quoting and tracking tools for the sales floor. Sign in with your littlechapel.com account.">
+<meta property="og:url" content="https://jerrifus.github.io/chapel-stuff/">
+<meta property="og:image" content="https://jerrifus.github.io/chapel-stuff/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pixel-art wedding cake with a wrench and hammer stuck in it, on a red sign over a garage door">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jerrifus.github.io/chapel-stuff/og.png">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{
+  --k:#1a1414; --red:#c8202a; --redhi:#ec4a52; --redlo:#86111a;
+  --chrome:#d6dde3; --cream:#f3e9d2; --yel:#e8b923; --px:4px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:'VT323',ui-monospace,monospace;font-size:22px;line-height:1.15;color:var(--cream);background:#c9a26b;overflow:hidden}
+
+/* the garage door (same look as the Toolkit page) */
+#door{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;
+  background:repeating-linear-gradient(180deg,#b9c0c6 0 26px,#8d959c 26px 30px,#d3d9de 30px 34px,#b9c0c6 34px 56px);
+  border-bottom:10px solid var(--k);overflow:auto}
+#door .sign{background:var(--red);color:#fff;border:var(--px) solid var(--k);box-shadow:inset 4px 4px 0 var(--redhi),inset -4px -4px 0 var(--redlo),8px 8px 0 rgba(0,0,0,.3);max-width:560px;width:100%;padding:20px 20px 22px;text-align:center}
+#door h1{font-family:'Press Start 2P',monospace;font-size:clamp(14px,3.4vw,22px);line-height:1.5;margin:0 0 12px;color:var(--yel);text-shadow:2px 2px 0 var(--k)}
+#door p{margin:0 0 12px;font-size:22px}
+#door .mail{background:var(--cream);color:var(--k);border:3px solid var(--k);padding:8px 10px;font-size:21px}
+#door .mail a{color:var(--red)}
+#door .open{cursor:pointer;margin-top:16px;display:inline-block;font-family:'Press Start 2P',monospace;font-size:13px;background:var(--yel);color:var(--k);border:3px solid var(--k);box-shadow:0 5px 0 #8f6a1a;padding:12px 18px 11px;text-decoration:none}
+#door .open:hover{filter:brightness(1.08)}
+#door .open:focus-visible{outline:4px dashed #fff;outline-offset:3px}
+#door .here{font-size:19px;color:#ffe3e3;margin:10px 0 0}
+#door .handle{position:absolute;bottom:22px;left:50%;width:120px;margin-left:-60px;height:14px;background:var(--chrome);border:3px solid var(--k)}
+</style>
+</head>
+<body>
+<div id="door" role="main" aria-labelledby="door-h">
+  <div class="sign">
+    <h1 id="door-h">VENUE SPECIALIST<br>TOOLKIT</h1>
+    <p>Quoting and tracking tools for the sales floor. More get added here as they are ready.</p>
+    <p>Sign in with your littlechapel.com Google account. If Google shows a different account or says you need access, switch to your littlechapel.com account.</p>
+    <p class="mail">Something wrong or missing? Email Jerry at <a href="mailto:jerry.owens@littlechapel.com?subject=Venue%20Specialist%20Toolkit">jerry.owens@littlechapel.com</a></p>
+    <a class="open" id="go" href="https://script.google.com/a/macros/littlechapel.com/s/AKfycbxpTSaXu0JAfjPZI0yk4nDk4u8FBbMoNzj_fJnplS3dM6vZ4ZzUIHK_f_Bm7XI2Ubpy/exec?from=door">&#9650; Sign in</a>
+    <p class="here">Already signed in? You go straight in and the garage door rolls up.</p>
+  </div>
+  <div class="handle" aria-hidden="true"></div>
+</div>
+</body>
+</html>
